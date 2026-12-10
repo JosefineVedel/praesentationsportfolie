@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portrætbilleder</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/alleprojekter.css">
+</head>
+<body class="projekt2-side">
+  <header class="site-header">
+  <a class="site-logo" href="../index.html">
+    <img src="../img/jvlogo.png" alt="">
+    <span>JvDesign.dk</span>
+  </a>
+  <nav class="site-menu" aria-label="Hovedmenu">
+    <a href="../index.html">Hjem</a>
+    <a href="mere-om-mig.html">Om mig</a>
+    <a href="projekter.html">Projekter</a>
+  </nav>
+  <div class="site-ikoner">
+    <img src="../img/telefon-hvid.png" alt="Telefon">
+    <img src="../img/mail-hvid.png" alt="Mail">
+  </div>
+</header>
+<main class="portraet">
+  <h1>Portrætfotografering</h1>
+
+  <div class="portraet-layout">
+    <div>
+    <div class="foer-efter portraet-sammenligning">
+      <img src="../img/efter1.jpg" alt="Portræt efter redigering">
+      <img class="foer-foto" src="../img/portraetfoer1.jpg" alt="Portræt før redigering">
+
+      <input type="range" min="0" max="100" value="50"
+             aria-label="Vis mere eller mindre af portrættet før redigering"
+             oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+    </div>
+  <div class="foto-valg" role="group" aria-label="Vis før eller efter">
+    <button type="button" onclick="visPortraet(100)">Før</button>
+    <button type="button" onclick="visPortraet(0)">Efter</button>
+  </div>
+</div>
+    <section class="portraet-redigering">
+      <h2>Min redigering</h2>
+      <ul>
+        <li>Lys og kontrast</li>
+        <li>Hudtoner</li>
+        <li>Farver</li>
+        <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum fugit perspiciatis facere rerum reiciendis quasi ex aperiam? Ullam, velit iusto adipisci tempore dicta excepturi dignissimos, ratione necessitatibus accusamus, libero optio!</li>
+      </ul>
+    </section>
+  </div>
+  <div class="portraet-raekke" role="group" aria-label="Vælg et portræt">
+  <button type="button" data-portraet="2">Portræt 2</button>
+  <button type="button" data-portraet="3">Portræt 3</button>
+  <button type="button" data-portraet="4">Portræt 4</button>
+  <button type="button" data-portraet="5">Portræt 5</button>
+</div>
+</main>
+<script>
+  const sammenligning = document.querySelector('.portraet-sammenligning');
+  const efterFoto = sammenligning.querySelector('img');
+  const foerFoto = sammenligning.querySelector('.foer-foto');
+  const skyder = sammenligning.querySelector('input');
+  let stortPortraet = '1';
+
+  document.querySelectorAll('.portraet-raekke button').forEach((knap) => {
+    function visMiniature(nummer) {
+      knap.dataset.portraet = nummer;
+      knap.textContent = `Portræt ${nummer}`;
+      knap.setAttribute('aria-label', `Vis portræt ${nummer}`);
+
+      const miniature = new Image();
+      miniature.alt = '';
+      miniature.onload = () => {
+        if (knap.dataset.portraet === nummer) {
+          knap.replaceChildren(miniature);
+        }
+      };
+    miniature.src = nummer === '1' || nummer === '2'
+  ? `../img/efter${nummer}.jpg`
+  : `../img/portraetefter${nummer}.jpg`;
+    }
+    visMiniature(knap.dataset.portraet);
+
+    knap.addEventListener('click', () => {
+      const valgtPortraet = knap.dataset.portraet;
+      const nytEfterFoto = new Image();
+      const nytFoerFoto = new Image();
+
+      Promise.all([nytEfterFoto, nytFoerFoto].map((foto, indeks) => {
+        return new Promise((resolve, reject) => {
+          foto.onload = resolve;
+          foto.onerror = reject;
+          const variant = indeks === 0 ? 'efter' : 'foer';
+         foto.src = valgtPortraet === '2' || (valgtPortraet === '1' && variant === 'efter')
+  ? `../img/${variant}${valgtPortraet}.jpg`
+  : `../img/portraet${variant}${valgtPortraet}.${variant === "foer" && Number(valgtPortraet) >= 3 ? "JPG" : "jpg"}`;
+        });
+      })).then(() => {
+        if (knap.dataset.portraet !== valgtPortraet) return;
+
+        efterFoto.src = nytEfterFoto.src;
+        efterFoto.alt = `Portræt ${valgtPortraet} efter redigering`;
+        foerFoto.src = nytFoerFoto.src;
+        foerFoto.alt = `Portræt ${valgtPortraet} før redigering`;
+        skyder.value = 50;
+        sammenligning.style.setProperty('--deling', '50%');
+
+        visMiniature(stortPortraet);
+        stortPortraet = valgtPortraet;
+      }).catch(() => {
+        alert(`Læg før- og efterbilledet til portræt ${valgtPortraet} i projektmappen først.`);
+      });
+    });
+  });
+</script>
+<script>
+  function visPortraet(procent) {
+    const skyder = document.querySelector('.portraet-sammenligning input');
+    skyder.value = procent;
+    skyder.dispatchEvent(new Event('input'));
+  }
+</script>
+</body>
+</html>

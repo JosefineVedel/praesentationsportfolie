@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram-feed og fotoredigering</title>
+   <link rel="stylesheet" href="../css/index.css">
+<link rel="stylesheet" href="../css/alleprojekter.css">
+</head>
+<body class="projekt1-side">
+    <header class="site-header">
+  <a class="site-logo" href="../index.html">
+    <img src="../img/logo1.png" alt="Logo">
+    <span>JvDesign.dk</span>
+  </a>
+  <nav class="site-menu" aria-label="Hovedmenu">
+    <a href="../index.html">Hjem</a>
+    <a href="mere-om-mig.html">Om mig</a>
+    <a href="projekter.html">Projekter</a>
+  </nav>
+  <div class="site-ikoner">
+    <img src="../img/telefon-hvid.png" alt="Telefon">
+    <img src="../img/mail-hvid.png" alt="Mail">
+  </div>
+</header>
+<h1 class="projekt1-titel">Instagram-feed og fotoredigering</h1>
+<div class="insta-layout">
+<div class="insta-mockup">
+  <img src="../img/macbookinsta.png" alt="Mit Instagram-feed vist på en MacBook">
+
+  <a class="insta-link" style="--venstre: 13.96%; --bredde: 14.69%;"
+     href="#billede-1" aria-label="Åbn billedet fra skøjtebanen"></a>
+
+  <a class="insta-link" style="--venstre: 28.65%; --bredde: 15.41%;"
+     href="#billede-2" aria-label="Åbn billedet af caféen"></a>
+
+  <a class="insta-link" style="--venstre: 44.06%; --bredde: 15.32%;"
+     href="#billede-3" aria-label="Åbn portrættet i den hvide kjole"></a>
+
+  <a class="insta-link" style="--venstre: 59.38%; --bredde: 15.41%;"
+     href="#billede-4" aria-label="Åbn billedet fra stranden"></a>
+
+  <a class="insta-link" style="--venstre: 74.79%; --bredde: 14.06%;"
+     href="#billede-5" aria-label="Åbn billedet af scooteren"></a>
+</div>
+  <div class="insta-visning">
+    <div class="insta-intro">
+  <h2>Vælg et billede</h2>
+  <p>Klik på et billede i Instagram-feedet. Brug skyderen til at se forskellen mellem originalen og min redigering.</p>
+</div>
+    <section id="billede-1" class="insta-foto">
+      <h2>På skøjtebanen</h2>
+     <div class="foer-efter">
+  <img src="../img/after1.jpg" alt="Skøjtebanen efter redigering">
+<img class="foer-foto" src="../img/before1.jpg" alt="Skøjtebanen før redigering">
+  <input type="range" min="0" max="100" value="50"
+         aria-label="Vis mere eller mindre af originalen"
+         oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+</div>
+<div class="foto-valg" role="group" aria-label="Vis før eller efter">
+  <button type="button" onclick="visFoto(this, 100)">Før</button>
+  <button type="button" onclick="visFoto(this, 0)">Efter</button>
+</div>
+<div class="foto-beskrivelse">
+  <h3>Min redigering</h3>
+  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+</div>
+    </section>
+
+    <section id="billede-2" class="insta-foto">
+      <h2>Fra introtur</h2>
+     <div class="foer-efter">
+  <img src="../img/after2.jpg" alt="Introtur">
+<img class="foer-foto" src="../img/before2.jpg" alt="Introtur før redigering">
+  <input type="range" min="0" max="100" value="50"
+         aria-label="Vis mere eller mindre af originalen"
+         oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+</div>
+<div class="foto-beskrivelse">
+  <h3>Min redigering</h3>
+  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+</div>
+ </section>
+
+    <section id="billede-3" class="insta-foto">
+      <h2>Photoshoot</h2>
+     <div class="foer-efter">
+  <img src="../img/after3.jpg" alt="Photoshoot efter redigering">
+<img class="foer-foto" src="../img/before3.jpg" alt="Photoshoot før redigering">
+  <input type="range" min="0" max="100" value="50"
+         aria-label="Vis mere eller mindre af originalen"
+         oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+</div>
+<div class="foto-beskrivelse">
+  <h4>Min redigering</h4>
+  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+</div>
+    </section>
+
+    <section id="billede-4" class="insta-foto">
+      <h2>Sif-på-stranden</h2>
+     <div class="foer-efter">
+  <img src="../img/after4.jpg" alt="Sif på stranden efter redigering">
+<img class="foer-foto" src="../img/before4.jpg" alt="Sif på stranden før redigering">
+  <input type="range" min="0" max="100" value="50"
+         aria-label="Vis mere eller mindre af originalen"
+         oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+</div>
+<div class="foto-beskrivelse">
+  <h3>Min redigering</h3>
+  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+</div>
+    </section>
+
+    <section id="billede-5" class="insta-foto">
+      <h2>Italien</h2>
+     <div class="foer-efter">
+  <img src="../img/after5.jpg" alt="Italien efter redigering">
+<img class="foer-foto" src="../img/before5.jpg" alt="Italien før redigering">
+  <input type="range" min="0" max="100" value="50"
+         aria-label="Vis mere eller mindre af originalen"
+         oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
+</div>
+<div class="foto-beskrivelse">
+  <h3>Min redigering</h3>
+  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+</div>
+    </section>
+  </div>
+</div>
+
+<section class="redigeringsgreb">
+  <h2>Min redigering i Lightroom</h2>
+  <div class="redigeringsgreb-grid">
+    <article>
+      <span class="redigeringsgreb-ikon" aria-hidden="true">☀</span>
+      <h3>Lys</h3>
+      <p>Jeg justerer lys og skygger, så detaljerne træder frem.</p>
+    </article>
+    <article>
+      <span class="redigeringsgreb-ikon" aria-hidden="true">♨</span>
+      <h3>Farvetemperatur</h3>
+      <p>Jeg gør tonerne varmere eller køligere alt efter den stemning, jeg vil skabe.</p>
+    </article>
+    <article>
+      <span class="redigeringsgreb-ikon" aria-hidden="true">◐</span>
+      <h3>Kontrast</h3>
+      <p>Jeg justerer forskellen mellem lyse og mørke områder for at give billedet dybde.</p>
+    </article>
+  </div>
+</section>
+
+<script>
+  function visFoto(knap, procent) {
+    const skyder = knap.closest('.insta-foto').querySelector('input[type="range"]');
+    skyder.value = procent;
+    skyder.dispatchEvent(new Event('input'));
+  }
+
+  document.querySelectorAll('.insta-foto').forEach((sektion) => {
+    if (sektion.querySelector('.foto-valg')) return;
+
+    sektion.querySelector('.foer-efter').insertAdjacentHTML('afterend', `
+      <div class="foto-valg" role="group" aria-label="Vis før eller efter">
+        <button type="button" onclick="visFoto(this, 100)">Før</button>
+        <button type="button" onclick="visFoto(this, 0)">Efter</button>
+      </div>
+    `);
+  });
+</script>
+</body>
+
+</html>
