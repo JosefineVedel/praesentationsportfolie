@@ -29,3 +29,15 @@
     grid-template-columns: 1fr;
   }
 }
+.om-mig-rosa {
+  background-color: #FAE9ED;
+}
+
+.om-mig-brun {
+  background-color: #FAF6F1;
+    border-bottom: 0;
+}
+.site-footer {
+  margin-top: 0;
+}
+

@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&family=Playfair+Display:wght@700&display=swap");
 
 h1 {
+  text-align: center;
   font-family: "Playfair Display", Georgia, serif;
   font-weight: 700;
   font-size: 48px;
@@ -352,9 +353,6 @@ header li.header-logo a {
   
 }
 /* Kun på Projekt 2 */
-.projekt2-side h1 {
-  text-align: center;
-}
 .projekt2-side .portraet-redigering {
   background-color: #fae9ed;
   border: 1px solid #e8c6ce;
@@ -371,9 +369,6 @@ header li.header-logo a {
   padding: 0 20px;
 }
 
-.portraet h1 {
-  text-align: center;
-}
 .projekt2-side .portraet-sammenligning {
   max-width: 500px;
   overflow: hidden;
@@ -498,11 +493,229 @@ header li.header-logo a {
   outline-offset: -2px;
   box-shadow: 0 0 14px #c5a64366;
 }
+
+
+
+
+/* Projekt 3 – Logodesign */
+.projekt3-side 
+.promo-projekt {
+  width: min(94%, 1000px);
+  margin: 0 auto 48px;
+}
+
+.promo-projekt video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #4a3028;
+  border-radius: 12px;
+}
+
+.promo-scener {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.promo-scener button {
+  overflow: hidden;
+  padding: 0;
+  background: #fae9ed;
+  color: #4a3028;
+  border: 1px solid #c5a643;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.promo-scener button:hover,
+.promo-scener button:focus-visible {
+  outline: 2px solid #c5a643;
+  outline-offset: 3px;
+}
+
+.promo-scener img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.promo-scener span {
+  display: block;
+  padding: 8px;
+}
+
+@media (max-width: 550px) {
+  .promo-scener {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Projekt 4 – Logodesign */
 .projekt4-side {
   background-color: #FAF6F1;
 }
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+}
 
-.projekt4-side h1 {
+.logo-kort {
+  background: #fae9ed;
+  border: 1px solid #c5a643;
+  border-radius: 16px;
+  padding: 16px;
   text-align: center;
 }
+
+.logo-kort h2 {
+  margin: 0 0 12px;
+}
+
+.logo-preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background-color: #faf6f1;
+  border: 1px solid #c5a643;
+  border-radius: 12px;
+  transition: background-color 200ms ease;
+}
+
+.logo-preview img {
+  display: block;
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.logo-farver {
+  border: 0;
+  margin: 12px 0 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.logo-farver legend {
+  margin: 0 auto 8px;
+}
+
+.logo-farver input {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  margin: 4px 6px;
+  border: 1px solid #c5a643;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.logo-farver input[value="creme"] {
+  background-color: #faf6f1;
+}
+
+.logo-farver input[value="rosa"],
+.logo-kort:has(input[value="rosa"]:checked) .logo-preview {
+  background-color: #dca9a5;
+}
+
+.logo-farver input[value="brun"],
+.logo-kort:has(input[value="brun"]:checked) .logo-preview {
+  background-color: #4a3028;
+}
+
+.logo-farver input:checked {
+  outline: 2px solid #c5a643;
+  outline-offset: 3px;
+}
+
+.logo-farver input:focus-visible {
+  outline: 2px dashed #4a3028;
+  outline-offset: 4px;
+}
+
+@media (max-width: 550px) {
+  .logo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Projekt 5 – Logodesign */
+.projekt4-side {
+  background-color: #FAF6F1;
+}
+.spa-gave {
+  max-width: 760px;
+  margin: 24px auto 48px;
+  padding: clamp(16px, 4vw, 32px);
+  text-align: center;
+  background: #fae9ed;
+  border: 1px solid #c5a643;
+  border-radius: 16px;
+  color: #4a3028;
+}
+
+.spa-gave-scene {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.spa-gave-kort,
+.spa-gave-kuvert {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.spa-gave-kuvert {
+  inset: 5% auto 5% 0;
+  width: 52%;
+  background: #e8cba6;
+  border: 1px solid #a4774d;
+}
+
+.spa-gave-kort {
+  inset: 13% auto 13% 8%;
+  width: 40%;
+  background: #fffaf3;
+  transform: translateX(var(--åbning));
+}
+
+.spa-gave-nøgle {
+  display: block;
+  appearance: none;
+  width: min(100%, 280px);
+  height: 6px;
+  margin: 20px auto 12px;
+  background: #c5a643;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+.spa-gave-nøgle::-webkit-slider-thumb {
+  appearance: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #c5a643;
+  border-radius: 50%;
+  background: #fffaf3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%234a3028' stroke-width='2' d='M14 9a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-1 3 7 7m-3-3 2-2m-5-1 2-2'/%3E%3C/svg%3E") center / 24px no-repeat;
+}
+
+
+/* Projekt 6 – Logodesign */
+.projekt4-side {
+  background-color: #FAF6F1;
+}
+
+
+
