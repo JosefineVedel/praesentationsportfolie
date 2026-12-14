@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ukendt</title>
+    <title>Reklamevideo for produkt</title>
    <link rel="stylesheet" href="/css/index.css">
       <link rel="stylesheet" href="/css/alleprojekter.css">
 </head>
@@ -34,7 +34,39 @@
 </details>
   </div>
 </header>
-<h1>Ukendt</h1>
+<h1>Reklamevideo for produkt</h1>
+<main class="promo-projekt">
+  <video id="projekt3-video" controls muted playsinline preload="metadata">
+    <source src="../video/promo.mp4" type="video/mp4">
+  </video>
+
+  <div class="promo-scener">
+    <button type="button" data-tid="0">
+      <img src="../img/promo-design.jpg" alt="">
+      <span>Design</span>
+    </button>
+
+    <button type="button" data-tid="5">
+      <img src="../img/promo-foto.jpg" alt="">
+      <span>Film</span>
+    </button>
+
+    <button type="button" data-tid="10">
+      <img src="../img/promo-kor.jpg" alt="">
+      <span>Redigering</span>
+    </button>
+  </div>
+</main>
+
+<script>
+  const video = document.querySelector('#projekt3-video');
+
+  document.querySelectorAll('.promo-scener button').forEach((knap) => {
+    knap.addEventListener('click', () => {
+      video.currentTime = Number(knap.dataset.tid);
+    });
+  });
+</script>
 <footer class="site-footer">
   <a href="/index.html" class="footer-logo">
     <img src="/img/logo1.png" alt="">
