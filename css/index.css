@@ -115,7 +115,9 @@ color: #C5A643;
   height: auto;
   border-radius: 40px;
   aspect-ratio: 4 / 3;
-  object-fit: contain;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  border: 2px solid #C5A643;
 }
 @media (max-width: 550px) {
   .hero {
