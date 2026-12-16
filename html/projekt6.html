@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reklamevideo for produkt</title>
+    <title>Ikondesign</title>
    <link rel="stylesheet" href="../css/index.css">
-      <link rel="stylesheet" href="../css/alleprojekter.css">
+   <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
-<body>
+<body class="projekt6-side">
   <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
     <span>JvDesign.dk</span>
   </a>
   <nav class="site-menu" aria-label="Hovedmenu">
-    <a href="../index.html" >Hjem</a>
-    <a href="../html/mere-om-mig.html">Om mig</a>
-    <a href="../html/projekter.html" aria-current="page" >Projekter</a>
+    <a href="../index.html">Hjem</a>
+    <a href="mere-om-mig.html">Om mig</a>
+    <a href="../html/projekter.html" aria-current="page">Projekter</a>
   </nav>
- <div class="site-ikoner">
+  <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
     <img src="../img/telefon-hvid.png" alt="Vis telefonnummer">
@@ -34,39 +34,47 @@
 </details>
   </div>
 </header>
-<h1>Reklamevideo for produkt</h1>
-<main class="promo-projekt">
-  <video id="projekt3-video" controls muted playsinline preload="metadata">
-    <source src="../video/promo.mp4" type="video/mp4">
-  </video>
+<h1>Ikondesign</h1>
+<main class="ikon-projekt">
+  <p class="ikon-intro">Jeg har tegnet mit eget ikonsæt i Illustrator til JvDesign.dk. Ikonerne er bygget af enkle former med samme stregtykkelse, runde hjørner og min brune brandfarve, så de passer til resten af sitet.</p>
 
-  <div class="promo-scener">
-    <button type="button" data-tid="0">
-      <img src="../img/promo-design.jpg" alt="">
-      <span>Design</span>
-    </button>
-
-    <button type="button" data-tid="5">
-      <img src="../img/promo-foto.jpg" alt="">
-      <span>Film</span>
-    </button>
-
-    <button type="button" data-tid="10">
-      <img src="../img/promo-kor.jpg" alt="">
-      <span>Redigering</span>
-    </button>
+  <div class="ikon-grid">
+    <article class="ikon-kort">
+      <div class="ikon-preview"><img src="../img/ikon-kamera.svg" alt="Ikon af et kamera"></div>
+      <h2>Kamera</h2>
+    </article>
+    <article class="ikon-kort">
+      <div class="ikon-preview"><img src="../img/ikon-mobil.svg" alt="Ikon af en mobiltelefon"></div>
+      <h2>Mobil</h2>
+    </article>
+    <article class="ikon-kort">
+      <div class="ikon-preview"><img src="../img/ikon-mail.svg" alt="Ikon af en kuvert"></div>
+      <h2>Mail</h2>
+    </article>
+    <article class="ikon-kort">
+      <div class="ikon-preview"><img src="../img/ikon-telefon.svg" alt="Ikon af et telefonrør"></div>
+      <h2>Telefon</h2>
+    </article>
   </div>
+
+  <section class="redigeringsgreb">
+    <h2>Mine designvalg</h2>
+    <div class="redigeringsgreb-grid">
+      <article>
+        <h3>Ens streg</h3>
+        <p>Alle ikoner har samme stregtykkelse, så de står ens ved siden af hinanden.</p>
+      </article>
+      <article>
+        <h3>Runde former</h3>
+        <p>Runde hjørner og ender matcher de runde kort og knapper på sitet.</p>
+      </article>
+      <article>
+        <h3>SVG</h3>
+        <p>Ikonerne er eksporteret som SVG, så de er skarpe på alle skærme og fylder meget lidt.</p>
+      </article>
+    </div>
+  </section>
 </main>
-
-<script>
-  const video = document.querySelector('#projekt3-video');
-
-  document.querySelectorAll('.promo-scener button').forEach((knap) => {
-    knap.addEventListener('click', () => {
-      video.currentTime = Number(knap.dataset.tid);
-    });
-  });
-</script>
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">
@@ -76,7 +84,7 @@
   <nav aria-label="Footermenu">
     <strong>Navigation</strong>
     <a href="../index.html">Hjem</a>
-    <a href="../html/mere-om-mig.html">Om mig</a>
+    <a href="mere-om-mig.html">Om mig</a>
     <a href="../html/projekter.html">Projekter</a>
   </nav>
 <div class="footer-kontakt">
@@ -86,4 +94,5 @@
 </div>
   <small>© 2026 JvDesign.dk</small>
 </footer>
+
 </body>

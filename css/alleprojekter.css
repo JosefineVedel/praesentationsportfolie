@@ -719,3 +719,60 @@ header li.header-logo a {
 
 
 
+
+
+/* Kun på Projekt 6: ikondesign */
+.ikon-intro {
+  max-width: 60ch;
+  margin: 0 auto 32px;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.ikon-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+}
+
+.ikon-kort {
+  background: #fae9ed;
+  border: 1px solid #c5a643;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+}
+
+.ikon-kort h2 {
+  margin: 12px 0 0;
+  font-size: 22px;
+}
+
+.ikon-preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background-color: #faf6f1;
+  border: 1px solid #c5a643;
+  border-radius: 12px;
+}
+
+.ikon-preview img {
+  width: 45%;
+  height: 45%;
+  object-fit: contain;
+}
+
+.projekt6-side .redigeringsgreb {
+  margin-bottom: 48px;
+}
+
+@media (max-width: 900px) {
+  .ikon-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lag_1" data-name="Lag 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-width: 4px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #452b24;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #452b24;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M13.74,10.72c0,12.06,7.12,21.82,15.93,21.82"/>
+  <rect class="cls-2" x="11.41" y="9.74" width="7.32" height="4.65" rx="2" ry="2" transform="translate(5.04 -4.43) rotate(20)"/>
+  <rect class="cls-2" x="26.01" y="30.22" width="7.32" height="4.65" rx="2" ry="2" transform="translate(-2.88 62.21) rotate(-90)"/>
+</svg>
