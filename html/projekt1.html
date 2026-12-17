@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
 <body class="projekt1-side">
+    <!-- Header: logo, menu og kontaktikoner -->
     <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
@@ -18,6 +19,7 @@
     <a href="mere-om-mig.html">Om mig</a>
     <a href="projekter.html">Projekter</a>
   </nav>
+ <!-- Telefon og mail foldes ud ved klik (<details>) -->
  <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
@@ -37,6 +39,7 @@
 <main>
 <h1 class="projekt1-titel">Instagram-feed og fotoredigering</h1>
 <div class="insta-layout">
+<!-- MacBook med Instagram-feed. Usynlige links ligger oven på hvert billede -->
 <div class="insta-mockup">
   <img src="../img/macbookinsta.png" alt="Mit Instagram-feed vist på en MacBook">
 
@@ -56,6 +59,7 @@
      href="#billede-5" aria-label="Åbn billedet af scooteren"></a>
 </div>
   <div class="insta-visning">
+    <!-- Hvert billede har sin egen sektion, som vises, når man klikker på det i feedet -->
     <section id="billede-1" class="insta-foto">
       <h2>På skøjtebanen</h2>
      <div class="foer-efter">
@@ -141,6 +145,7 @@
   </div>
 </div>
 
+<!-- Tre kort om mine redigeringsgreb i Lightroom -->
 <section class="lr-sektion">
   <h2>Min redigering i Lightroom</h2>
   <div class="lr-grid">
@@ -163,12 +168,14 @@
 </section>
 
 <script>
+  // Knapperne Før/Efter flytter skyderen helt til den ene side
   function visFoto(knap, procent) {
     const skyder = knap.closest('.insta-foto').querySelector('input[type="range"]');
     skyder.value = procent;
     skyder.dispatchEvent(new Event('input'));
   }
 
+  // Giver det valgte billede i feedet en guldramme
   function markerAktivtBillede() {
     document.querySelectorAll('.insta-link').forEach((link) => {
       link.classList.toggle('aktiv', link.getAttribute('href') === location.hash);
@@ -177,6 +184,7 @@
   window.addEventListener('hashchange', markerAktivtBillede);
   markerAktivtBillede();
 
+  // Tilføjer Før/Efter-knapper under de billeder, der ikke allerede har dem
   document.querySelectorAll('.insta-foto').forEach((sektion) => {
     if (sektion.querySelector('.foto-valg')) return;
 
@@ -189,6 +197,7 @@
   });
 </script>
 </main>
+<!-- Footer: logo, navigation og kontakt -->
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">

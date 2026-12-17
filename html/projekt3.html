@@ -8,6 +8,7 @@
    <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
 <body class="projekt3-side">
+  <!-- Header: logo, menu og kontaktikoner -->
   <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
@@ -18,6 +19,7 @@
     <a href="mere-om-mig.html">Om mig</a>
     <a href="projekter.html" aria-current="page">Projekter</a>
   </nav>
+  <!-- Telefon og mail foldes ud ved klik (<details>) -->
   <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
@@ -36,10 +38,12 @@
 </header>
 <main class="promo-projekt">
 <h1>Redigering af forsidevideo</h1>
+  <!-- Præsentationsvideoen -->
   <video id="projekt3-video" controls muted playsinline preload="metadata">
     <source src="../img/forsidevideolys.mp4" type="video/mp4">
   </video>
 
+  <!-- Knapper der springer til et bestemt sekund i videoen (data-tid) -->
   <div class="promo-scener">
     <button type="button" data-tid="0">
       <img src="../img/promo-foto.jpg" alt="Fotografering i studiet med kamera og lys">
@@ -62,6 +66,7 @@
 </main>
 
 <script>
+  // Klik på en knap sætter videoens tid til knappens data-tid
   const video = document.querySelector('#projekt3-video');
 
   document.querySelectorAll('.promo-scener button').forEach((knap) => {
@@ -70,6 +75,7 @@
     });
   });
 </script>
+<!-- Footer: logo, navigation og kontakt -->
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">

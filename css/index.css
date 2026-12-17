@@ -1,12 +1,15 @@
 
+/* Skrifttyper fra Google Fonts: Inria Serif (brødtekst) og Playfair Display (overskrifter) */
 @import url("https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&family=Playfair+Display:wght@700&display=swap");
 
+/* Grundindstillinger for hele sitet: ingen kant, brødtekst-skrift og brun tekstfarve */
 body {
   margin: 0;
   font-family: "Inria Serif", Georgia, serif;
   color: #452B24;
 }
 
+/* Overskrifter og brødtekst – samme stil på alle sider. clamp() gør h1 og h2 mindre på mobil */
 h1 {
   font-family: "Playfair Display", Georgia, serif;
   font-weight: 700;
@@ -49,6 +52,7 @@ line-height: 1.6;
 
 }
 
+/* Forside: introduktion og video side om side */
 .hero {
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(0, 2fr);
@@ -60,6 +64,7 @@ line-height: 1.6;
   padding-bottom: 40px;
   border-bottom: 2px solid #C5A643;
 }
+/* Videoen på forsiden med runde hjørner og guldkant */
 .hero-video {
   display: block;
   width: 100%;
@@ -69,6 +74,7 @@ line-height: 1.6;
   aspect-ratio: 16 / 9;
   border: 2px solid #C5A643;
 }
+/* Mobil: introduktion og video under hinanden */
 @media (max-width: 550px) {
   .hero {
     grid-template-columns: 1fr;
@@ -76,6 +82,7 @@ line-height: 1.6;
   }
 
 }
+/* Knapperne "Mere om mig" og "Se projekter" */
 .cta-forside {
 display: inline-block;
 padding: 14px 32px;
@@ -95,6 +102,7 @@ text-decoration: none;
 .cta-forside:hover, .cta-forside:focus-visible {
   text-decoration: underline;
 }
+/* Knapperne centreres under introduktion og video */
 .hero-knapper {
   grid-column: 1 / -1;
   display: flex;
@@ -106,6 +114,7 @@ text-decoration: none;
 .hero-knapper :hover {
   color: #C5A643;
 }
+/* Forside: sektionen med udvalgte projekter */
 .udvalgte-projekter {
   background-color: #ffffff;
   padding: 40px 24px
@@ -113,11 +122,13 @@ text-decoration: none;
 .udvalgte-projekter h2 {
   margin: 0 0 24px;
 }
+/* Gitter med projektkort, tre i en række */
 .projekt-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px
 }
+/* Projektkort med billede øverst og tekst nederst */
 .projektkort {
   display: flex;
   flex-direction: column;
@@ -160,6 +171,7 @@ text-decoration: none;
   text-decoration: none;
 }
 
+/* Guldstreg under "Se projekt", der vokser frem ved hover (laves med ::after) */
 .projektkort a::after {
   content: "";
   display: block;
@@ -175,16 +187,19 @@ text-decoration: none;
   transform: scaleX(1);
 }
 
+/* Animationen vises kun, hvis brugeren ikke har slået bevægelse fra */
 @media (prefers-reduced-motion: no-preference) {
   .projektkort a::after {
     transition: transform 200ms ease;
   }
 }
+/* Mobil: ét projektkort pr. række */
 @media (max-width: 550px) {
   .projekt-grid {
     grid-template-columns: 1fr;
   }
 }
+/* Kortet løfter sig ved hover – kun på enheder med mus */
 @media (hover:hover) and (prefers-reduced-motion: no-preference) {
   .projektkort:hover {
     transform: translateY(-5px);
@@ -195,6 +210,7 @@ text-decoration: none;
 
   }
 }
+/* Header: logo, menu og kontaktikoner i tre kolonner */
 .site-header {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -233,6 +249,7 @@ text-decoration: none;
   justify-content: center;
   gap: 20px;
 }
+/* Computer: guldlinjer på hver side af menuen */
 @media (min-width: 701px) {
   .site-header .site-menu {
     border-left: 1px solid #c5a643;
@@ -241,6 +258,7 @@ text-decoration: none;
     padding: 4px 24px;
   }
 }
+/* Guldstreg under den side, man er på */
 .site-menu a[aria-current="page"] {
   border-bottom: 2px solid #c5a643;
 }
@@ -256,6 +274,7 @@ text-decoration: none;
   object-fit: contain;
 }
 
+/* Mobil: menuen flyttes ned på sin egen linje */
 @media (max-width: 550px) {
   .site-header {
     grid-template-columns: 1fr auto;
@@ -267,6 +286,7 @@ text-decoration: none;
     grid-column: 1 / -1;
     grid-row: 2;
   }}
+/* Footer: logo, navigation og kontakt i tre kolonner (samme farve som headeren) */
 .site-footer {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -323,6 +343,7 @@ text-decoration: none;
   text-align: center;
 }
 
+/* Mobil: footerens kolonner under hinanden */
 @media (max-width: 700px) {
   .site-footer {
     grid-template-columns: 1fr;
@@ -334,6 +355,7 @@ text-decoration: none;
     border-left: 0;
   }
 }
+/* Telefon- og mailikon i headeren: nummer og mail foldes ud ved klik (<details>) */
 .header-kontakt {
   position: relative;
 }
@@ -347,10 +369,12 @@ text-decoration: none;
   cursor: pointer;
 }
 
+/* Skjuler den lille pil, som <details> ellers viser i Safari */
 .header-kontakt summary::-webkit-details-marker {
   display: none;
 }
 
+/* Boksen med nummer eller mail, der vises under ikonet */
 .header-kontakt span {
   position: absolute;
   top: calc(100% + 6px);

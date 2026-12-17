@@ -8,6 +8,7 @@
    <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
 <body class="projekt5-side">
+  <!-- Header: logo, menu og kontaktikoner -->
   <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
@@ -18,6 +19,7 @@
     <a href="mere-om-mig.html">Om mig</a>
     <a href="projekter.html" aria-current="page">Projekter</a>
   </nav>
+  <!-- Telefon og mail foldes ud ved klik (<details>) -->
   <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
@@ -36,6 +38,7 @@
 </header>
 <main>
 <h1>Laserskåret gaveide</h1>
+<!-- Interaktiv gave: træk i nøglen, så kortet glider ud af kuverten -->
 <section class="spa-gave" style="--åbning: 0%; border-width: 2px; border-radius: 20px;">
   <h2>Træk i nøglen</h2>
 
@@ -53,11 +56,13 @@
   </div>
 
   <label for="spa-nøgle">Træk nøglen mod højre for at åbne gaven</label>
+  <!-- Skyderen sætter CSS-variablen åbning, som flytter kortet -->
   <input id="spa-nøgle" class="spa-gave-nøgle"
          type="range" min="0" max="100" value="0"
          oninput="this.closest('.spa-gave').style.setProperty('--åbning', this.value + '%')">
 </section>
 
+<!-- Fire kort om processen fra idé til gave -->
 <section class="lr-sektion">
   <h2>Fra idé til gave</h2>
   <div class="lr-grid lr-grid-fire">
@@ -95,6 +100,7 @@
   </div>
 </section>
 </main>
+<!-- Footer: logo, navigation og kontakt -->
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">

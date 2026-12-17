@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
 <body class="projekt2-side">
+  <!-- Header: logo, menu og kontaktikoner -->
   <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
@@ -18,6 +19,7 @@
     <a href="mere-om-mig.html">Om mig</a>
     <a href="projekter.html">Projekter</a>
   </nav>
+  <!-- Telefon og mail foldes ud ved klik (<details>) -->
   <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
@@ -39,6 +41,7 @@
 
   <div class="portraet-layout">
     <div>
+    <!-- Før/efter-slider: skyderen styrer, hvor meget af før-billedet der vises -->
     <div class="foer-efter portraet-sammenligning">
       <img src="../img/efter1.jpg" alt="Portræt efter redigering">
       <img class="foer-foto" src="../img/portraetfoer1.jpg" alt="Portræt før redigering">
@@ -59,6 +62,7 @@
       <p>Med skyderen kan du selv sammenligne portrætterne før og efter redigeringen.</p>
     </section>
   </div>
+  <!-- Små portrætter: klik for at skifte det store billede -->
   <div class="portraet-raekke" role="group" aria-label="Vælg et portræt">
   <button type="button" data-portraet="2">Portræt 2</button>
   <button type="button" data-portraet="3">Portræt 3</button>
@@ -67,6 +71,7 @@
 </div>
 </main>
 <script>
+  // Finder slideren og de to billeder
   const sammenligning = document.querySelector('.portraet-sammenligning');
   const efterFoto = sammenligning.querySelector('img');
   const foerFoto = sammenligning.querySelector('.foer-foto');
@@ -74,6 +79,7 @@
   let stortPortraet = '1';
 
   document.querySelectorAll('.portraet-raekke button').forEach((knap) => {
+    // Viser et lille portræt på knappen
     function visMiniature(nummer) {
       knap.dataset.portraet = nummer;
       knap.textContent = `Portræt ${nummer}`;
@@ -92,6 +98,7 @@
     }
     visMiniature(knap.dataset.portraet);
 
+    // Ved klik: hent før- og efterbilledet og byt med det store portræt
     knap.addEventListener('click', () => {
       const valgtPortraet = knap.dataset.portraet;
       const nytEfterFoto = new Image();
@@ -125,12 +132,14 @@
   });
 </script>
 <script>
+  // Knapperne Før/Efter flytter skyderen helt til den ene side
   function visPortraet(procent) {
     const skyder = document.querySelector('.portraet-sammenligning input');
     skyder.value = procent;
     skyder.dispatchEvent(new Event('input'));
   }
 </script>
+<!-- Footer: logo, navigation og kontakt -->
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">

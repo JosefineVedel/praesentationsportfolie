@@ -8,6 +8,7 @@
    <link rel="stylesheet" href="../css/alleprojekter.css">
 </head>
 <body class="projekt4-side">
+  <!-- Header: logo, menu og kontaktikoner -->
   <header class="site-header">
   <a class="site-logo" href="../index.html">
     <img src="../img/logo1.png" alt="">
@@ -18,6 +19,7 @@
     <a href="mere-om-mig.html">Om mig</a>
     <a href="projekter.html" aria-current="page">Projekter</a>
   </nav>
+  <!-- Telefon og mail foldes ud ved klik (<details>) -->
   <div class="site-ikoner">
   <details class="header-kontakt">
   <summary>
@@ -46,6 +48,7 @@
     og se, hvordan det ændrer sig på lyse og mørke baggrunde.
   </p>
 </div>
+<!-- Tre logoer med farveknapper til baggrunden -->
 <div class="logo-grid">
   <article class="logo-kort">
     <h2>Logo 1</h2>
@@ -95,12 +98,14 @@
 </div>
 </main>
 <script>
+  // Den valgte farve gemmes i data-baggrund, som CSS bruger til at skifte baggrund
   document.querySelectorAll('.logo-farver input').forEach((valg) => {
     valg.addEventListener('change', () => {
       valg.closest('.logo-kort').dataset.baggrund = valg.value;
     });
   });
 </script>
+<!-- Footer: logo, navigation og kontakt -->
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">

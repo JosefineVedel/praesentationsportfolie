@@ -1,3 +1,4 @@
+/* Om mig: hver sektion har billede og tekst side om side */
 .hero {
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(0, 2fr);
@@ -9,26 +10,31 @@
   padding-bottom: 40px;
   border-bottom: 2px solid #C5A643;
 }
+/* Mobil: billede og tekst under hinanden */
 @media (max-width: 550px) {
   .hero {
     grid-template-columns: 1fr;
     gap: 20px
   }}
+/* To lige brede kolonner på Om mig */
   .om-mig-hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
+/* Billederne på Om mig med runde hjørner */
 .om-mig-hero .hero-img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: 20px;
 }
+/* Mobil: én kolonne */
 @media (max-width: 550px) {
   .om-mig-hero {
     grid-template-columns: 1fr;
   }
 }
+/* Skiftende baggrundsfarver på sektionerne */
 .om-mig-rosa {
   background-color: #FAE9ED;
 }
@@ -37,10 +43,12 @@
   background-color: #FAF6F1;
     border-bottom: 0;
 }
+/* Footeren ligger direkte under sidste sektion */
 .site-footer {
   margin-top: 0;
 }
 
+/* Sidens overskrift "Om mig" i samme rosa farve som første sektion */
 .om-mig-titel {
   margin: 0;
   padding: 32px 24px 0;
