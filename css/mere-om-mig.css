@@ -41,3 +41,11 @@
   margin-top: 0;
 }
 
+
+/* Tablet og iPad */
+@media (min-width: 551px) and (max-width: 900px) {
+  .om-mig-hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
