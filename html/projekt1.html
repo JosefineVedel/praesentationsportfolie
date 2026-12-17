@@ -10,7 +10,7 @@
 <body class="projekt1-side">
     <header class="site-header">
   <a class="site-logo" href="../index.html">
-    <img src="../img/logo1.png" alt="Logo">
+    <img src="../img/logo1.png" alt="">
     <span>JvDesign.dk</span>
   </a>
   <nav class="site-menu" aria-label="Hovedmenu">
@@ -23,7 +23,7 @@
   <summary>
     <img src="../img/ikon-telefon.svg" alt="Vis telefonnummer">
   </summary>
-  <span>45+ 22 61 40 83</span>
+  <span>+45 22 61 40 83</span>
 </details>
 
 <details class="header-kontakt">
@@ -34,6 +34,7 @@
 </details>
   </div>
 </header>
+<main>
 <h1 class="projekt1-titel">Instagram-feed og fotoredigering</h1>
 <div class="insta-layout">
 <div class="insta-mockup">
@@ -55,14 +56,10 @@
      href="#billede-5" aria-label="Åbn billedet af scooteren"></a>
 </div>
   <div class="insta-visning">
-    <div class="insta-intro">
-  <h2>Vælg et billede</h2>
-  <p>Klik på et billede i Instagram-feedet. Brug skyderen til at se forskellen mellem originalen og min redigering.</p>
-</div>
     <section id="billede-1" class="insta-foto">
       <h2>På skøjtebanen</h2>
      <div class="foer-efter">
-  <img src="../img/after1.jpg" alt="Skøjtebanen efter redigering">
+  <img src="../img/skoejteoptimering.jpg" alt="Skøjtebanen efter redigering">
 <img class="foer-foto" src="../img/before1.jpg" alt="Skøjtebanen før redigering">
   <input type="range" min="0" max="100" value="50"
          aria-label="Vis mere eller mindre af originalen"
@@ -74,14 +71,14 @@
 </div>
 <div class="foto-beskrivelse">
   <h3>Min redigering</h3>
-  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+  <p>Jeg sænkede højlysene, så isen og lyskæderne ikke blev udbrændte, og skruede op for farvemætningen, så de røde mursten og juletræet står stærkere.</p>
 </div>
     </section>
 
     <section id="billede-2" class="insta-foto">
       <h2>Fra introtur</h2>
      <div class="foer-efter">
-  <img src="../img/after2.jpg" alt="Introtur">
+  <img src="../img/flensburgoptimering.jpg" alt="Introtur efter redigering">
 <img class="foer-foto" src="../img/before2.jpg" alt="Introtur før redigering">
   <input type="range" min="0" max="100" value="50"
          aria-label="Vis mere eller mindre af originalen"
@@ -89,29 +86,29 @@
 </div>
 <div class="foto-beskrivelse">
   <h3>Min redigering</h3>
-  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+  <p>Jeg dæmpede eksponeringen og højlysene, så den hvide facade og parasollerne fik detaljer tilbage, og gav farverne lidt mere mætning.</p>
 </div>
  </section>
 
     <section id="billede-3" class="insta-foto">
-      <h2>Photoshoot</h2>
+      <h2>På ferie</h2>
      <div class="foer-efter">
-  <img src="../img/after3.jpg" alt="Photoshoot efter redigering">
-<img class="foer-foto" src="../img/before3.jpg" alt="Photoshoot før redigering">
+  <img src="../img/ferieoptimering.jpg" alt="Ferieportræt efter redigering">
+<img class="foer-foto" src="../img/before3.jpg" alt="Ferieportræt før redigering">
   <input type="range" min="0" max="100" value="50"
          aria-label="Vis mere eller mindre af originalen"
          oninput="this.parentElement.style.setProperty('--deling', this.value + '%')">
 </div>
 <div class="foto-beskrivelse">
-  <h4>Min redigering</h4>
-  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+  <h3>Min redigering</h3>
+  <p>Her gik jeg efter et mere dramatisk udtryk. Jeg gjorde billedet markant mørkere og trak højlysene ned, så skyerne træder frem, og den hvide kjole står i kontrast til omgivelserne.</p>
 </div>
     </section>
 
     <section id="billede-4" class="insta-foto">
-      <h2>Sif-på-stranden</h2>
+      <h2>Sif på stranden</h2>
      <div class="foer-efter">
-  <img src="../img/after4.jpg" alt="Sif på stranden efter redigering">
+  <img src="../img/sifoptimering.jpg" alt="Sif på stranden efter redigering">
 <img class="foer-foto" src="../img/before4.jpg" alt="Sif på stranden før redigering">
   <input type="range" min="0" max="100" value="50"
          aria-label="Vis mere eller mindre af originalen"
@@ -119,14 +116,14 @@
 </div>
 <div class="foto-beskrivelse">
   <h3>Min redigering</h3>
-  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+  <p>Jeg sænkede eksponeringen og kontrasten i højlysene, så sandet ikke var overeksponeret, og hjertet i sandet og skyggerne blev tydeligere.</p>
 </div>
     </section>
 
     <section id="billede-5" class="insta-foto">
       <h2>Italien</h2>
      <div class="foer-efter">
-  <img src="../img/after5.jpg" alt="Italien efter redigering">
+  <img src="../img/italienoptimering.jpeg" alt="Italien efter redigering">
 <img class="foer-foto" src="../img/before5.jpg" alt="Italien før redigering">
   <input type="range" min="0" max="100" value="50"
          aria-label="Vis mere eller mindre af originalen"
@@ -134,9 +131,13 @@
 </div>
 <div class="foto-beskrivelse">
   <h3>Min redigering</h3>
-  <p>Jeg gjorde lyset varmere og lysnede skyggerne, så personerne træder tydeligere frem.</p>
+  <p>Jeg trak højlysene ned, så himlen blev blå i stedet for hvid, og øgede mætningen, så det grønne og den hvide scooter fremstår skarpere.</p>
 </div>
     </section>
+    <div class="insta-intro">
+  <h2>Vælg et billede</h2>
+  <p>Klik på et billede i Instagram-feedet. Brug skyderen til at se forskellen mellem originalen og min redigering.</p>
+</div>
   </div>
 </div>
 
@@ -151,7 +152,7 @@
     <article class="lr-kort">
       <div class="lr-preview"><img src="../img/lr-farvetemperatur.jpg" alt="Lightroom-skydere til hvidbalance, temperatur og tone"></div>
       <h3>Farvetemperatur</h3>
-      <p>Jeg gør tonerne varmere eller køligere alt efter den stemning, jeg vil skabe.</p>
+      <p>Med temperatur og tone kan jeg gøre et billede varmere eller køligere. I mine fem billeder beholdt jeg de naturlige farver og arbejdede i stedet med lys og mætning.</p>
     </article>
     <article class="lr-kort">
       <div class="lr-preview"><img src="../img/lr-kontrast.jpg" alt="Lightroom-skydere til tekstur, klarhed og dis"></div>
@@ -168,6 +169,14 @@
     skyder.dispatchEvent(new Event('input'));
   }
 
+  function markerAktivtBillede() {
+    document.querySelectorAll('.insta-link').forEach((link) => {
+      link.classList.toggle('aktiv', link.getAttribute('href') === location.hash);
+    });
+  }
+  window.addEventListener('hashchange', markerAktivtBillede);
+  markerAktivtBillede();
+
   document.querySelectorAll('.insta-foto').forEach((sektion) => {
     if (sektion.querySelector('.foto-valg')) return;
 
@@ -179,6 +188,7 @@
     `);
   });
 </script>
+</main>
 <footer class="site-footer">
   <a href="../index.html" class="footer-logo">
     <img src="../img/logo1.png" alt="">
@@ -189,7 +199,7 @@
     <strong>Navigation</strong>
     <a href="../index.html">Hjem</a>
     <a href="mere-om-mig.html">Om mig</a>
-    <a href="../html/projekter.html">Projekter</a>
+    <a href="projekter.html">Projekter</a>
   </nav>
 <div class="footer-kontakt">
   <strong>Kontakt</strong>

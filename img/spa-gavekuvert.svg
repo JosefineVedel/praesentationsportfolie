@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370mm" height="270mm" viewBox="0 0 370 270">
+  <title>En nat for os to – laserskåret gavekuvert</title>
+  <desc>Til kort på 150 × 100 mm. Forside øverst til venstre, bagside øverst til højre, U-formet afstandsstykke nederst til venstre og nøgle nederst til højre. Rød er skærekontur, sort er gravering i denne tegning.</desc>
+  <g fill="none" stroke="#ff0000" stroke-width="0.1">
+    <path id="forside" d="M15 15 H171 Q175 15 175 19 V60 A12 12 0 0 0 175 84 V125 Q175 129 171 129 H15 Q11 129 11 125 V19 Q11 15 15 15 Z"/>
+    <rect id="bagside" x="195" y="15" width="164" height="114" rx="4"/>
+    <path id="afstandsstykke" d="M15 145 H171 Q175 145 175 149 V151 H17 V253 H175 V255 Q175 259 171 259 H15 Q11 259 11 255 V149 Q11 145 15 145 Z"/>
+    <path id="noegle" d="M225 175 C225 165 236 161 243 167 C251 164 258 170 257 178 C257 185 252 189 246 189 H245 V218 H254 V224 H245 V230 H251 V236 H238 V189 C231 189 225 183 225 175 Z"/>
+    <circle id="baandhul" cx="241" cy="176" r="3"/>
+  </g>
+  <g id="graveringslinjer" fill="none" stroke="#000000" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 22 L83 89 Q93 100 104 89 L168 22 M18 122 L64 75 M168 122 L121 75"/>
+    <path d="M90.8 83 L91.8 78 A2.7 2.7 0 1 1 94.2 78 L95.2 83 Z"/>
+  </g>
+  <text id="graveringstekst" x="93" y="52" text-anchor="middle" fill="#000000" font-family="Georgia, serif" font-style="italic" font-size="8">En nat for os to</text>
+</svg>

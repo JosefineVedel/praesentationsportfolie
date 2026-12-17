@@ -30,7 +30,7 @@ body {
 .projektkort .ikon-kortbillede img {
   width: 70%;
   height: auto;
-  aspect-ratio: 1;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
 }
 
@@ -41,4 +41,9 @@ body {
   .projekt-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+.projektkort img.logo-cover {
+  object-fit: contain; 
+  padding: 30px;
+  box-sizing: border-box;
 }

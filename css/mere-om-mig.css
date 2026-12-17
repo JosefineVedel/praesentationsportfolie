@@ -41,6 +41,13 @@
   margin-top: 0;
 }
 
+.om-mig-titel {
+  margin: 0;
+  padding: 32px 24px 0;
+  text-align: center;
+  background-color: #FAE9ED;
+}
+
 
 /* Tablet og iPad */
 @media (min-width: 551px) and (max-width: 900px) {
